@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap");
+
+:root{color-scheme:light dark;--bg:#f3f4f2;--ink:#1c1d1f;--wall:#1c1d1f;--led:#f7f9fb;--sign:#f4d21f;--wood:#a86f3d}
+@media(prefers-color-scheme:dark){:root{--bg:#141516;--ink:#eceeec;--wall:#232528;--wood:#c99360}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.55 Barlow,system-ui,sans-serif}
+h1,h2,.brand{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1;margin:0 0 .6rem}
+h1{font-size:clamp(3.5rem,9vw,7rem)}h2{font-size:clamp(2rem,4vw,3rem)}
+a{color:inherit}a:focus-visible{outline:3px solid var(--wood);outline-offset:3px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;padding:1rem 4vw;background:var(--wall);color:var(--led)}
+.brand{display:flex;gap:.5rem;align-items:center;font-size:1.7rem;margin:0;text-decoration:none}
+.brand i{width:26px;height:22px;background:var(--led);clip-path:polygon(0 0,100% 0,50% 100%,0 0,22% 14%,50% 70%,78% 14%,22% 14%)}
+nav{display:flex;gap:1.2rem;align-items:center}nav a{text-decoration:none}nav [aria-current]{color:var(--sign)}
+section{padding:3rem 4vw}img{display:block;max-width:100%;height:auto}
+.hero{display:grid;grid-template-columns:1fr 1.7fr;gap:2.5rem;align-items:center;background:var(--wall);color:var(--led)}
+.btn{display:inline-block;margin:.5rem .6rem .5rem 0;padding:.8rem 1.4rem;background:var(--sign);color:#1c1d1f;font-weight:600;text-decoration:none;border:2px solid var(--sign)}
+.ghost{background:none;color:inherit;border-color:currentColor}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;align-items:start}figure{margin:0}figcaption{padding-top:.4rem}
+.find,.contact{display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;border-top:6px solid var(--wood)}
+address{font-style:normal;margin-bottom:.8rem}
+.map{width:100%;border:0;min-height:460px}.map.small{min-height:300px}
+footer{padding:1.5rem 4vw;background:var(--wall);color:var(--led)}
+@media(max-width:900px){.hero,.grid,.find,.contact{grid-template-columns:1fr}.map{min-height:340px}}
